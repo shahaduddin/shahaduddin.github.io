@@ -10,7 +10,7 @@ const Hero: React.FC = () => {
             <div className="relative mx-auto min-h-[78vh] overflow-hidden rounded-[2rem] border border-slate-800/80 bg-slate-900/70 shadow-[0_0_0_1px_rgba(255,255,255,0.02),0_30px_80px_rgba(2,6,23,0.55)] backdrop-blur-xl">
                 <div className="absolute inset-0">
                     <img
-                        src="/shahad_theme.png"
+                        src="/shahad_theme.jpg"
                         alt="Shahad Uddin"
                         className="h-full w-full object-cover object-[center_18%] sm:object-center"
                     />
